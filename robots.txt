@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.phytomemone-usa.store/sitemap.xml
+Sitemap: https://phytomemone-usa.store/sitemap.xml
